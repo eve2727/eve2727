@@ -1,6 +1,6 @@
-<p>
-  <a href="https://github.com/eve2727">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=eve2727&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F159006439%3Fv%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=eve2727&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F159006439%3Fv%3D4&amp;mode=light" alt="eve2727 — Architectural Blueprint CAD" width="100%"></picture>
+<p align="center">
+  <a href="https://github.com/eve2727/ascii-portrait">
+    <img src="portrait.gif" alt="My live ASCII portrait" width="100%">
   </a>
 </p>
 
