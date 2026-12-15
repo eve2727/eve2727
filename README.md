@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://github.com/eve2727/ascii-portrait">
-    <img src="portrait%20(1).gif" alt="My live ASCII portrait" width="100%">
-  </a>
+  <img src="banner-live.gif" alt="eve2727 banner" width="100%">
 </p>
 
 <p>
