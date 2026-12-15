@@ -10,9 +10,11 @@
   <a href="https://github.com/eve2727?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=eve2727&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=eve2727&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
 </p>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=eve2727&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=eve2727&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
-</p>
+<p align="center">
+  <a href="https://github.com/eve2727/ascii-portrait">
+    <img src="https://raw.githubusercontent.com/eve2727/eve2727/main/portrait-small.gif" alt="My live ASCII portrait" width="100%">
+  </a>
+</p>>
 
 <p>
   <a href="https://github.com/eve2727/skin-cancer-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=eve2727&amp;skin=blueprint-cad&amp;i=0&amp;r=skin-cancer-detection&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=eve2727&amp;skin=blueprint-cad&amp;i=0&amp;r=skin-cancer-detection&amp;mode=light" alt="skin-cancer-detection" width="49%"></picture></a>&nbsp;<a href="https://github.com/eve2727/Deep-Learning-Research-Publication"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=eve2727&amp;skin=blueprint-cad&amp;i=1&amp;r=Deep-Learning-Research-Publication&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=eve2727&amp;skin=blueprint-cad&amp;i=1&amp;r=Deep-Learning-Research-Publication&amp;mode=light" alt="Deep-Learning-Research-Publication" width="49%"></picture></a>
