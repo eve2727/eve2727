@@ -1,10 +1,6 @@
 <p align="center">
-  <img src="banner-live-small.gif" alt="eve2727 banner" width="100%">
-</p>
-
-<p align="center">
   <a href="https://github.com/eve2727/ascii-portrait">
-    <img src="banner-live.gif" alt="eve2727 - live ASCII portrait" width="100%">
+    <img src="banner-live-small.gif" alt="eve2727 - live ASCII portrait" width="100%">
   </a>
 </p>
 
@@ -30,4 +26,4 @@
   <a href="https://github.com/eve2727"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=eve2727&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=eve2727&amp;skin=blueprint-cad&amp;mode=light" alt="eve2727's contribution space shooter" width="100%"></picture></a>
 </p>
 
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=eve2727">GitSkins</a></sub
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=eve2727">GitSkins</a></sub>
