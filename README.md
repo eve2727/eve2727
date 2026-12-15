@@ -1,3 +1,4 @@
+<img width="1920" height="869" alt="animated-ascii-portrait (1)" src="https://github.com/user-attachments/assets/42562ddc-71a8-402e-b6c1-6ae7c2f8a5ad" />
 <div align="center">
 
 <a href="https://eve2727.github.io/ascii-portrait/">
