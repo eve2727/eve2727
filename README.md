@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/eve2727/ascii-portrait">
-    <img src="portrait.gif" alt="My live ASCII portrait" width="100%">
+    <img src="portrait%20(1).gif" alt="My live ASCII portrait" width="100%">
   </a>
 </p>
 
@@ -9,12 +9,6 @@
   <a href="https://github.com/eve2727/skin-cancer-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=eve2727&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=skin-cancer-detection&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=eve2727&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=skin-cancer-detection&amp;mode=light" alt="skin-cancer-detection" height="32"></picture></a>
   <a href="https://github.com/eve2727?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=eve2727&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=eve2727&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/eve2727/ascii-portrait">
-    <img src="https://raw.githubusercontent.com/eve2727/eve2727/main/portrait-small.gif" alt="My live ASCII portrait" width="100%">
-  </a>
-</p>>
 
 <p>
   <a href="https://github.com/eve2727/skin-cancer-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=eve2727&amp;skin=blueprint-cad&amp;i=0&amp;r=skin-cancer-detection&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=eve2727&amp;skin=blueprint-cad&amp;i=0&amp;r=skin-cancer-detection&amp;mode=light" alt="skin-cancer-detection" width="49%"></picture></a>&nbsp;<a href="https://github.com/eve2727/Deep-Learning-Research-Publication"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=eve2727&amp;skin=blueprint-cad&amp;i=1&amp;r=Deep-Learning-Research-Publication&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=eve2727&amp;skin=blueprint-cad&amp;i=1&amp;r=Deep-Learning-Research-Publication&amp;mode=light" alt="Deep-Learning-Research-Publication" width="49%"></picture></a>
@@ -32,4 +26,4 @@
   <a href="https://github.com/eve2727"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=eve2727&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=eve2727&amp;skin=blueprint-cad&amp;mode=light" alt="eve2727's contribution space shooter" width="100%"></picture></a>
 </p>
 
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=eve2727">GitSkins</a></sub>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=eve2727">GitSkins</a></sub
