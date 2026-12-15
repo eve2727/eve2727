@@ -2,6 +2,12 @@
   <img src="banner-live.gif" alt="eve2727 banner" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://github.com/eve2727/ascii-portrait">
+    <img src="banner-live.gif" alt="eve2727 - live ASCII portrait" width="100%">
+  </a>
+</p>
+
 <p>
   <a href="https://github.com/eve2727"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=eve2727&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=eve2727&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@eve2727" height="32"></picture></a>
   <a href="https://github.com/eve2727/skin-cancer-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=eve2727&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=skin-cancer-detection&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=eve2727&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=skin-cancer-detection&amp;mode=light" alt="skin-cancer-detection" height="32"></picture></a>
