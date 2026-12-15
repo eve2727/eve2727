@@ -1,5 +1,13 @@
 
 
-https://github.com/user-attachments/assets/5a8b75de-158c-4a49-b4c4-6b1cb3be7008
+<div align="center">
+
+PASTE_VIDEO_LINK_HERE
+
+### ▶ [Open my live ASCII portrait](https://eve2727.github.io/ascii-portrait/)
+
+[`</>` See the code](https://github.com/eve2727/ascii-portrait)
+
+</div>
 
 
