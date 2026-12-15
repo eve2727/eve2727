@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-live.gif" alt="eve2727 banner" width="100%">
+  <img src="banner-live-small.gif" alt="eve2727 banner" width="100%">
 </p>
 
 <p align="center">
