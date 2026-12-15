@@ -2,7 +2,9 @@
 
 <div align="center">
 
-PASTE_VIDEO_LINK_HERE
+
+https://github.com/user-attachments/assets/94828848-a432-4fc8-84b1-2c971604f9d7
+
 
 ### ▶ [Open my live ASCII portrait](https://eve2727.github.io/ascii-portrait/)
 
